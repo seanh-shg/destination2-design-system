@@ -1,0 +1,79 @@
+/* ============================================================
+   DESTINATION2 — Design Tokens
+   Source: Figma "Desitination2-site-redesign-share.fig"
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@400&display=swap');
+
+:root {
+  /* Brand */
+  --c-navy:             #1B1464;
+  --c-navy-deep:        #002EA8;
+  --c-blue:             #0073EC;
+  --c-blue-mid:         #0065E2;
+  --c-cyan:             #97E7FF;
+  --c-periwinkle:       #C9D9FF;
+  --c-periwinkle-light: #EBF1FF;
+
+  /* Surface */
+  --c-white:            #FFFFFF;
+  --c-bg-light:         #F5F5F5;
+  --c-cream:            #F8F5F0;
+  --c-warm-card:        #F3F1E8;
+  --c-beige:            #D9D4C2;
+
+  /* Text */
+  --c-black:            #0C0C0D;
+  --c-text-primary:     #0C0C0D;
+  --c-text-dark:        #1F1F1F;
+  --c-text-secondary:   #444444;
+  --c-text-muted:       #757575;
+  --c-text-disabled:    #B3B3B3;
+
+  /* Semantic */
+  --c-positive:         #00B67A;
+  --c-warning:          #FBB231;
+  --c-danger:           #F0263C;
+
+  /* Border */
+  --c-border:           #DDDDDD;
+  --c-border-light:     #E6E6E6;
+
+  /* Typography */
+  --font-primary:       'Inter', sans-serif;
+  --font-mono:          'Roboto Mono', monospace;
+  --fw-regular:         400;
+  --fw-medium:          500;
+  --fw-semibold:        600;
+  --fw-bold:            700;
+
+  /* Spacing */
+  --sp-1:   4px;
+  --sp-2:   8px;
+  --sp-3:   12px;
+  --sp-4:   16px;
+  --sp-5:   20px;
+  --sp-6:   24px;
+  --sp-7:   32px;
+  --sp-8:   44px;
+  --sp-9:   48px;
+  --sp-10:  64px;
+  --sp-11:  72px;
+  --sp-12:  80px;
+
+  /* Border Radius */
+  --r-pill:     120px;
+  --r-card-lg:  24px;
+  --r-card:     16px;
+  --r-badge:    8px;
+
+  /* Shadows */
+  --shadow-search:   0px 4px 34px 0px rgba(0,0,0,0.14);
+  --shadow-dropdown: 0px 4px 16px 0px rgba(0,0,0,0.14);
+  --shadow-card:     0px 2px 8px 0px rgba(12,12,13,0.08);
+
+  /* Layout */
+  --layout-max:    1440px;
+  --layout-gutter: 72px;
+  --nav-height:    88px;
+}

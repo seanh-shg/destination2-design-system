@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Holidays to Dubai — Destination2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page">
+
+  <!-- ══════════════════════════════════════════════════
+       NAVIGATION — Light variant
+  ══════════════════════════════════════════════════ -->
+  <nav class="nav nav--light" aria-label="Main navigation">
+    <div class="nav__left">
+      <a href="index.html" class="nav__logo" aria-label="Destination2 home">
+        <img src="assets/logo-dark.svg" alt="Destination2" height="26">
+      </a>
+      <ul class="nav__links" role="list">
+        <li>
+          <a href="#" class="nav__link nav__link--light">
+            Destinations
+            <svg width="10" height="6" viewBox="0 0 12 8" fill="currentColor" aria-hidden="true">
+              <path d="M1.41 0L6 4.58 10.59 0 12 1.41 6 7.41 0 1.41z"/>
+            </svg>
+          </a>
+        </li>
+        <li><a href="#" class="nav__link nav__link--light">Deals</a></li>
+        <li><a href="#" class="nav__link nav__link--light">Cruise</a></li>
+      </ul>
+    </div>
+    <div class="nav__right">
+      <div class="nav__icons">
+        <button class="icon-btn icon-btn--light" aria-label="My account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#0C0C0D" aria-hidden="true">
+            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+          </svg>
+        </button>
+        <button class="icon-btn icon-btn--light" aria-label="Saved holidays">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0C0C0D" stroke-width="2" aria-hidden="true">
+            <path d="M16.5 3c-1.74 0-3.41.81-4.5 2.09C10.91 3.81 9.24 3 7.5 3 4.42 3 2 5.42 2 8.5c0 3.78 3.4 6.86 8.55 11.54L12 21.35l1.45-1.32C18.6 15.36 22 12.28 22 8.5 22 5.42 19.58 3 16.5 3zm-4.4 15.55l-.1.1-.1-.1C7.14 14.24 4 11.39 4 8.5 4 6.5 5.5 5 7.5 5c1.54 0 3.04.99 3.57 2.36h1.87C13.46 5.99 14.96 5 16.5 5c2 0 3.5 1.5 3.5 3.5 0 2.89-3.14 5.74-7.9 10.05z"/>
+          </svg>
+        </button>
+      </div>
+      <button class="nav__cta nav__cta--light" onclick="window.location.href='tel:01244604447'">
+        <svg width="13" height="22" viewBox="0 0 13 22" fill="#0C0C0D" aria-hidden="true">
+          <path d="M10.5 0h-8C1.12 0 0 1.12 0 2.5v17C0 20.88 1.12 22 2.5 22h8C11.88 22 13 20.88 13 19.5v-17C13 1.12 11.88 0 10.5 0zM6.5 21c-.83 0-1.5-.67-1.5-1.5S5.67 18 6.5 18s1.5.67 1.5 1.5S7.33 21 6.5 21zM11 17H2V3h9v14z"/>
+        </svg>
+        <span>Call to book<br><strong>01244 604 447</strong></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════
+       BREADCRUMB BAR
+  ══════════════════════════════════════════════════ -->
+  <nav class="breadcrumb-bar" aria-label="Breadcrumb">
+    <a href="index.html" class="breadcrumb__link">Home</a>
+    <span class="breadcrumb__sep" aria-hidden="true">›</span>
+    <span class="breadcrumb__current" aria-current="page">Holidays to Dubai</span>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════
+       RESULTS LAYOUT
+  ══════════════════════════════════════════════════ -->
+  <div class="results-layout">
+
+    <!-- ── Sidebar Filters ────────────────────────── -->
+    <aside class="sidebar" aria-label="Search filters">
+      <div class="filter-panel">
+
+        <div class="filter-panel__header">
+          <span class="filter-panel__count">2 filters selected</span>
+          <button class="filter-panel__clear">Clear all</button>
+        </div>
+
+        <!-- Price per person -->
+        <div class="filter-section">
+          <div class="filter-section__toggle" role="button" aria-expanded="true" tabindex="0">
+            <span class="filter-section__title">Price per person</span>
+            <svg class="filter-section__chevron" width="12" height="8" viewBox="0 0 12 8" fill="#444" aria-hidden="true">
+              <path d="M1.41 0L6 4.58 10.59 0 12 1.41 6 7.41 0 1.41z"/>
+            </svg>
+          </div>
+          <div class="filter-section__body">
+            <div class="price-range-label" id="price-display">£500 – £3,000</div>
+            <input type="range" id="price-slider" min="200" max="5000" value="3000"
+              aria-label="Maximum price per person" aria-valuemin="200" aria-valuemax="5000" aria-valuenow="3000">
+          </div>
+        </div>
+
+        <!-- Star rating -->
+        <div class="filter-section">
+          <div class="filter-section__toggle" role="button" aria-expanded="true" tabindex="0">
+            <span class="filter-section__title">Star rating</span>
+            <svg class="filter-section__chevron" width="12" height="8" viewBox="0 0 12 8" fill="#444" aria-hidden="true">
+              <path d="M1.41 0L6 4.58 10.59 0 12 1.41 6 7.41 0 1.41z"/>
+            </svg>
+          </div>
+          <div class="filter-section__body">
+            <div class="star-filters" role="group" aria-label="Filter by star rating">
+              <button class="star-pill is-selected" aria-pressed="true">
+                5
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="#FBB231" aria-hidden="true">
+                  <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                </svg>
+              </button>
+              <button class="star-pill" aria-pressed="false">
+                4
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="#FBB231" aria-hidden="true">
+                  <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                </svg>
+              </button>
+              <button class="star-pill" aria-pressed="false">
+                3
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="#FBB231" aria-hidden="true">
+                  <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                </svg>
+              </button>
+              <button class="star-pill" aria-pressed="false">
+                2
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="#FBB231" aria-hidden="true">
+                  <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Board type -->
+        <div class="filter-section">
+          <div class="filter-section__toggle" role="button" aria-expanded="true" tabindex="0">
+            <span class="filter-section__title">Board type</span>
+            <svg class="filter-section__chevron" width="12" height="8" viewBox="0 0 12 8" fill="#444" aria-hidden="true">
+              <path d="M1.41 0L6 4.58 10.59 0 12 1.41 6 7.41 0 1.41z"/>
+            </svg>
+          </div>
+          <div class="filter-section__body">
+            <div class="checkbox-list">
+              <label class="checkbox-item">
+                <input type="checkbox" aria-label="All inclusive">
+                All inclusive
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" aria-label="Half board">
+                Half board
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" aria-label="Bed and breakfast">
+                Bed &amp; breakfast
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" aria-label="Room only">
+                Room only
+              </label>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /filter-panel -->
+    </aside>
+
+    <!-- ── Results Main ───────────────────────────── -->
+    <main class="results-main" aria-label="Search results">
+      <div class="results-header">
+        <h1 class="results-count">784 holidays</h1>
+        <div class="results-sort">
+          <label class="results-sort__label" for="sort-select">Sort by:</label>
+          <select class="results-sort__select" id="sort-select" aria-label="Sort results">
+            <option value="recommended">Recommended</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="rating">Guest Rating</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Hotel cards rendered by app.js -->
+      <div class="hotel-grid" id="hotel-grid" aria-label="Holiday listings"></div>
+
+    </main>
+
+  </div><!-- /results-layout -->
+
+  <script src="js/app.js"></script>
+</body>
+</html>
